@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opriflo V5 System</title>
+    <style>
+        /* Remove all default browser spacing */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden; /* Hide browser scrollbars, let the App handle scrolling */
+            background-color: #1a1a1a; /* Match your app background */
+        }
+        
+        /* The Magic Window */
+        iframe {
+            width: 100vw;  /* 100% Viewport Width */
+            height: 100vh; /* 100% Viewport Height */
+            border: none;  /* No border */
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <iframe src="https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID_HERE/exec"></iframe>
+</body>
+</html>
